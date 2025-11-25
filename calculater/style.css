@@ -1,0 +1,64 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(93, 21, 21);
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+button {
+  border: none;
+  border-radius: 50%;
+  height: 45px;
+  width: 50px;
+  background-color: rgb(35, 33, 33);
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  transition: all 0.4s;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(26, 150, 233);
+  gap: 10px;
+  border-radius: 15px;
+  box-shadow: 18px 14px 19px 3px black;
+}
+
+.zero {
+  grid-column: span 2;
+  border-radius: 40px;
+  width: 100%;
+}
+
+#display {
+  padding: 15px;
+  background: black;
+  border: none;
+  border-radius: 15px;
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  color: white;
+  font-size: 1em;
+  text-align: right;
+}
+
+button:hover {
+  background-color: rgb(71, 67, 67);
+}
+
+.orange {
+  background-color: orange;
+}
+.orange:hover {
+  background-color: rgb(197, 131, 9);
+}
